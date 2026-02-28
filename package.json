@@ -47,7 +47,7 @@
     "pdfjs-dist": "^2.14.305",
     "prettier": "3.4.2",
     "pug": "^3.0.3",
-    "rollup": "^2.79.2",
+    "rollup": "^2.80.0",
     "rollup-plugin-copy": "^3.5.0"
   },
   "dependencies": {
